@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdelrahman Alnaggar | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Abdelrahman (Abdo) Alnaggar – aspiring data analyst skilled in Excel, Python, SQL, Power BI, and visualization." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0a0b0f;
+      --bg-2: #12131a;
+      --fg: #e6e6e9;
+      --muted: #a8aab8;
+      --brand: #7c8cff;
+      --brand-2: #5de1e6;
+      --card: #151825;
+      --border: #26283a;
+      --accent: #d2d8ff;
+      --shadow: 0 8px 30px rgba(0,0,0,.35);
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--fg); background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(124,140,255,.25), transparent 60%),
+        radial-gradient(1000px 500px at 90% 10%, rgba(93,225,230,.2), transparent 60%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+      line-height:1.6;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{opacity:.9}
+    img{max-width:100%; display:block}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(140%) blur(8px);
+      background:linear-gradient(180deg, rgba(10,11,15,.9), rgba(10,11,15,.6)); border-bottom:1px solid var(--border);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; gap:10px; align-items:center; font-weight:700}
+    .dot{width:10px; height:10px; border-radius:999px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); box-shadow:0 0 20px rgba(124,140,255,.6)}
+    .nav a{color:var(--fg); opacity:.9; margin-left:18px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border:1px solid var(--border); border-radius:12px; background:linear-gradient(180deg, #1a1d2a, #121521); box-shadow:var(--shadow)}
+    .btn.primary{border-color:transparent; background:linear-gradient(135deg, var(--brand), var(--brand-2)); color:#0a0b0f; font-weight:700}
+    .hero{padding:90px 0 40px}
+    .grid{display:grid; gap:22px}
+    @media(min-width:900px){.hero .grid{grid-template-columns: 1.1fr .9fr}}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01)); border:1px solid var(--border); border-radius:var(--radius); padding:26px; box-shadow:var(--shadow)}
+    h1,h2,h3{line-height:1.2;margin:0 0 12px}
+    h1{font-size:clamp(28px, 5vw, 46px)}
+    h2{font-size:clamp(22px, 3.2vw, 28px); margin-top:6px}
+    .muted{color:var(--muted)}
+    .chips{display:flex; flex-wrap:wrap; gap:10px}
+    .chip{padding:8px 12px; border:1px solid var(--border); background:#12131a; border-radius:999px; font-size:14px}
+    section{padding:26px 0}
+    .section-title{display:flex; align-items:center; gap:10px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); font-weight:600; margin:0 0 14px}
+    .section-title .bar{width:28px; height:2px; background:linear-gradient(90deg, var(--brand), var(--brand-2)); display:inline-block}
+    .two-col{display:grid; gap:18px}
+    @media(min-width:900px){.two-col{grid-template-columns:1fr 1fr}}
+    .timeline{display:grid; gap:16px}
+    .item{padding:18px; border:1px solid var(--border); border-radius:14px; background:rgba(255,255,255,.02)}
+    .item h3{margin:0 0 6px; font-size:18px}
+    .badge{font-size:12px; padding:4px 8px; border:1px solid var(--border); border-radius:999px; color:var(--muted)}
+    footer{padding:30px 0 60px; border-top:1px solid var(--border); margin-top:30px}
+    .contact-grid{display:grid; gap:12px}
+    @media(min-width:650px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+    .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:16px}
+    .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;clip:rect(0 0 0 0);overflow:hidden}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> Abdelrahman Alnaggar</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <div class="grid">
+        <div class="card">
+          <h1>Hi, I’m Abdo — Aspiring Data Analyst</h1>
+          <p class="muted">I’m driven by curiosity and a passion for uncovering stories hidden in data. I love exploring patterns, solving problems, and transforming numbers into insights that matter.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://www.linkedin.com/in/abdelrahman-alnaggar-4aab47288/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="mailto:abdoaln222@gmail.com">Email Me</a>
+            <a class="btn" href="#projects">View Project</a>
+          </div>
+        </div>
+        <div class="card">
+          <h2>About Me</h2>
+          <p>
+            I’m a beginner Data Analyst interested in learning how to turn data into insights. I’m building my skills with tools like Excel, Python, and SQL to grow in the data field. I approach every project with dedication, adaptability, and continuous learning.
+          </p>
+          <p class="muted">Based in Alexandria, Egypt.</p>
+          <div class="chips" aria-label="Highlights">
+            <span class="chip">Communication</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Problem-Solving</span>
+            <span class="chip">Time Management</span>
+            <span class="chip">Continuous Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3 class="section-title"><span class="bar"></span> Skills</h3>
+      <div class="two-col">
+        <div class="card">
+          <h3>Data Analysis & Visualization</h3>
+          <div class="chips">
+            <span class="chip">Excel</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">Matplotlib</span>
+            <span class="chip">Seaborn</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Programming & Databases</h3>
+          <div class="chips">
+            <span class="chip">Python (Pandas, NumPy)</span>
+            <span class="chip">SQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3 class="section-title"><span class="bar"></span> Education</h3>
+      <div class="timeline">
+        <div class="item">
+          <h3>Bachelor’s in Business Information Systems <span class="badge">2023 – 2027</span></h3>
+          <p class="muted">A degree blending business and technology: Database Management, Business Analytics, Systems Analysis, ERP, Programming, Networking, and Project Management.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h3 class="section-title"><span class="bar"></span> Experience</h3>
+      <div class="timeline">
+        <div class="item">
+          <h3>ALX Africa – AICE Program <span class="badge">2024</span></h3>
+          <p>Gained practical experience with AI tools to improve productivity and problem‑solving while developing communication, teamwork, and leadership skills.</p>
+        </div>
+        <div class="item">
+          <h3>AI for Business Training Program (NTI) <span class="badge">1 month</span></h3>
+          <p>Applied data analysis and machine learning to solve business problems. Enhanced Python, SQL, and data visualization skills with a practical business focus.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3 class="section-title"><span class="bar"></span> Project</h3>
+      <div class="card">
+        <h3>Flight Ticket Price Prediction Model</h3>
+        <p><strong>Objective:</strong> Design a predictive model to support smarter business decisions in the airline industry.</p>
+        <p><strong>Opportunity:</strong> Use AI to forecast market behavior and predict ticket prices.</p>
+        <p><strong>Implementation:</strong> Built and trained a machine learning model to estimate flight prices, showcasing data analysis and feature engineering skills.</p>
+        <p><strong>Impact:</strong> Delivered insights and a practical tool to anticipate trends, optimize pricing strategies, and improve competitiveness.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 class="section-title"><span class="bar"></span> Contact</h3>
+      <div class="contact-grid">
+        <div class="item"><strong>Location:</strong><br><span class="muted">Alexandria, Egypt</span></div>
+        <div class="item"><strong>Phone:</strong><br><a href="tel:+201069218392">01069218392</a></div>
+        <div class="item"><strong>Email:</strong><br><a href="mailto:abdoaln222@gmail.com">abdoaln222@gmail.com</a></div>
+      </div>
+      <div class="cta" style="margin-top:20px">
+        <a class="btn" href="https://www.linkedin.com/in/abdelrahman-alnaggar-4aab47288/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.portfolio.com" target="_blank" rel="noopener">Portfolio</a>
+        <a class="btn" href="#" onclick="window.scrollTo({top:0, behavior:'smooth'})">Back to top</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="muted">© <span id="year"></span> Abdelrahman Alnaggar • Built with HTML & CSS</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
